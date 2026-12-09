@@ -3,7 +3,10 @@ import { useLanguage } from '../hooks/useLanguage.js'
 import { translations } from '../i18n/translations.js'
 import './Home.css'
 
-const PORTRAIT_CARDS = [0, 1]
+const PORTRAIT_CARDS = [
+  { id: 0, src: '/images/vane_img_1.jpg', imgClass: 'hero__photo-img--primary' },
+  { id: 1, src: '/images/Vane_home_v5.png', imgClass: 'hero__photo-img--secondary' },
+]
 
 function Home() {
   const [frontCardId, setFrontCardId] = useState(0)
@@ -63,12 +66,11 @@ function Home() {
                 aria-label={t.home.photoSwapLabel}
                 aria-pressed={frontCardId === 1}
               >
-                {PORTRAIT_CARDS.map((cardId) => {
-                  const isFront = frontCardId === cardId
+                {PORTRAIT_CARDS.map((card) => {
+                  const isFront = frontCardId === card.id
                   const cardClasses = [
                     'hero__photo-card',
                     isFront ? 'hero__photo-card--front' : 'hero__photo-card--back',
-                    cardId === 1 ? 'hero__photo-card--alt' : '',
                     isSwapping
                       ? isFront
                         ? 'hero__photo-card--to-front'
@@ -79,12 +81,12 @@ function Home() {
                     .join(' ')
 
                   return (
-                    <span key={cardId} className={cardClasses}>
+                    <span key={card.id} className={cardClasses}>
                       <img
-                        src="/images/Vane_home_v5.png"
+                        src={card.src}
                         alt={isFront ? t.home.photoAltFront : ''}
                         aria-hidden={!isFront}
-                        className="hero__photo-img"
+                        className={`hero__photo-img ${card.imgClass}`}
                         draggable="false"
                       />
                       <span className="hero__photo-tint" aria-hidden="true" />
