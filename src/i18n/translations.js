@@ -4,10 +4,20 @@ export const translations = {
       home: 'Inicio',
       projects: 'Proyectos',
       experience: 'Experiencia',
-      resume: 'CV'
+      resume: 'CV',
+      socialAria: 'Redes sociales',
+      linkedinAria: 'LinkedIn de Vanesa Vasquez',
+      githubAria: 'GitHub de Vanesa Vasquez',
+      behanceAria: 'Behance de Vanesa Vasquez'
     },
     home: {
       badges: ['UX Designer', 'Web Developer'],
+      greeting: '¡Bienvenidos!',
+      titleLine1: 'Soy Vanesa',
+      titleLine2: 'Vasquez',
+      role: 'Soy UX/UI Designer y Fullstack Developer',
+      photoAltFront: 'Retrato de Vanesa Vasquez',
+      photoSwapLabel: 'Intercambiar fotografía frontal y trasera',
       titleFirst: 'Hola soy',
       titleSecond: 'Ux/ UI designer y fullstack developer',
       stickyNotes: [
@@ -364,10 +374,20 @@ export const translations = {
       home: 'Home',
       projects: 'Projects',
       experience: 'Experience',
-      resume: 'CV'
+      resume: 'CV',
+      socialAria: 'Social links',
+      linkedinAria: 'Vanesa Vasquez on LinkedIn',
+      githubAria: 'Vanesa Vasquez on GitHub',
+      behanceAria: 'Vanesa Vasquez on Behance'
     },
     home: {
       badges: ['UX Designer', 'Web Developer'],
+      greeting: 'Welcome!',
+      titleLine1: "I'm Vanesa",
+      titleLine2: 'Vasquez',
+      role: "I'm a UX/UI Designer and Fullstack Developer",
+      photoAltFront: 'Portrait of Vanesa Vasquez',
+      photoSwapLabel: 'Swap front and back portrait photo',
       titleFirst: 'Hi, I am a',
       titleSecond: 'UX/UI Designer and Fullstack Developer',
       stickyNotes: [
